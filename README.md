@@ -21,9 +21,9 @@
 
 ## 公開先
 
-**https://keio-omunikin.github.io/**
+**https://keio-omnikin.github.io/**
 
-- リポジトリ: `keio-omunikin/keio-omunikin.github.io`（Public）
+- リポジトリ: `keio-omnikin/keio-omnikin.github.io`（Public）
 - GitHub Pages は `main` ブランチのルートから配信。`<アカウント名>.github.io`
   という名前のリポジトリなので、Pages は自動で有効になっている
 - 認証はこのMacのSSH鍵 `~/.ssh/id_ed25519_omusa`。

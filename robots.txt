@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://keio-omunikin.github.io/sitemap.xml
+Sitemap: https://keio-omnikin.github.io

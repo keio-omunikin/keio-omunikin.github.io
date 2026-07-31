@@ -12,7 +12,7 @@ import re
 from pathlib import Path
 
 # ====== ここだけ書き換える ==========================================
-SITE_URL = "https://keio-omunikin.github.io"   # 末尾のスラッシュは付けない
+SITE_URL = "https://keio-omnikin.github.io"   # 末尾のスラッシュは付けない
 INSTAGRAM = "https://www.instagram.com/omnikin_circle/"
 # ===================================================================
 
