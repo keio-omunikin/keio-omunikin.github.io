@@ -310,6 +310,26 @@ em { font-style: normal; font-weight: 700; }
 .footer-nav a:hover { color: var(--accent); }
 .copyright { margin: 0; color: var(--sub); font-size: .78rem; letter-spacing: .04em; }
 
+/* ------------------------------------------------------ 下層ページ用 */
+.hero-sub { padding-block: calc(var(--header-h) + clamp(2.6rem, 8vw, 4.6rem)) clamp(2.4rem, 7vw, 4rem); }
+.hero-title-sub { font-size: clamp(2rem, 6.6vw, 3.2rem); }
+
+.crumbs { margin: 0 0 1.1rem; font-size: .82rem; color: var(--sub); text-align: left; }
+.crumbs a { color: var(--sub); text-decoration: none; }
+.crumbs a:hover { color: var(--accent); text-decoration: underline; }
+.crumbs span { margin-inline: .45em; }
+
+.prose > .h2 { margin-top: 3rem; font-size: clamp(1.35rem, 4.6vw, 1.8rem); }
+.prose > .h2:first-child { margin-top: 0; }
+.prose > .h2::after { width: 64px; height: 5px; margin-top: .9rem; }
+.prose p { margin: 1.1rem 0 0; color: var(--sub); }
+.prose p strong { color: var(--text); }
+.prose .bullets { margin-top: 1.2rem; }
+.prose .cta-row { margin-top: 2.2rem; }
+
+.bullets-lg li { font-size: .98rem; margin-bottom: .95em; }
+.bullets-lg li::before { top: .78em; }
+
 /* --------------------------------------------------------- 出現アニメ */
 .reveal { opacity: 0; transform: translateY(18px); }
 .reveal.is-in { opacity: 1; transform: none; transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.3,1); }

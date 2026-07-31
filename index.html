@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>慶應オムニキンサークル｜キンボールを、いちから。</title>
-<meta name="description" content="慶應義塾大学のオムニキンサークル。直径1.22mの大きなボールを使う「キンボール」を、全員初心者スタートで楽しんでいます。運動が得意じゃなくても、兼サーでも大丈夫。見学・体験はいつでも歓迎です。">
+<title>慶應オムニキンサークル｜キンボールのマイナースポーツサークル</title>
+<meta name="description" content="慶應義塾大学でキンボール（オムニキン）をやっているマイナースポーツサークルです。メンバー全員が大学から始めた初心者スタート。運動が苦手でも、兼サーでも、新歓の時期を過ぎてからでも入れます。見学・体験はいつでも歓迎。">
 
 <link rel="canonical" href="https://keio-omnikin.github.io/">
 <meta name="robots" content="index, follow">
@@ -15,8 +15,8 @@
 <!-- SNSでシェアされたときのカード -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="慶應オムニキンサークル">
-<meta property="og:title" content="慶應オムニキンサークル｜キンボールを、いちから。">
-<meta property="og:description" content="直径1.22mの大きなボールを使う「キンボール」のサークルです。全員が初心者スタート。運動が得意じゃなくても大丈夫。">
+<meta property="og:title" content="慶應オムニキンサークル｜キンボールのマイナースポーツサークル">
+<meta property="og:description" content="慶應でキンボール（オムニキン）をやっているマイナースポーツサークル。全員が大学から始めた初心者スタート。運動が苦手でも兼サーでも大丈夫。">
 <meta property="og:url" content="https://keio-omnikin.github.io/">
 <meta property="og:image" content="https://keio-omnikin.github.io/ogp.png">
 <meta property="og:locale" content="ja_JP">
@@ -46,6 +46,26 @@
   "sameAs": ["https://www.instagram.com/omnikin_circle/"]
 }
 </script>
+
+<!-- FAQ の構造化データ。検索結果に質問がそのまま並ぶことがある -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"キンボールって、どんな競技ですか？","acceptedAnswer":{"@type":"Answer","text":"直径1.22m・重さ約1kgの大きなボールを使い、1チーム4人・3チームが同時にコートへ入って戦う競技です。1986年にカナダで生まれました。"}},
+    {"@type":"Question","name":"慶應でマイナースポーツのサークルを探しています。","acceptedAnswer":{"@type":"Answer","text":"キンボールは日本ではまだ競技人口が少なく、慶應でやっているのはこのサークルだけです。だからこそ全員が同じスタートラインから始められます。"}},
+    {"@type":"Question","name":"新歓はいつやっていますか？","acceptedAnswer":{"@type":"Answer","text":"春の新歓期を中心に体験会を開いていますが、見学・体験の受け付けは一年中やっています。直近の日程は Instagram かDMでご確認ください。"}},
+    {"@type":"Question","name":"本当に初心者でも大丈夫ですか？","acceptedAnswer":{"@type":"Answer","text":"大丈夫です。むしろ経験者がいません。キンボールは高校の部活にほぼ無い競技なので、今いるメンバーも全員が大学から始めています。"}},
+    {"@type":"Question","name":"運動がすごく苦手なのですが……","acceptedAnswer":{"@type":"Answer","text":"問題ありません。走り込みや筋トレはしませんし、ボールは軽くて当たっても痛くないです。実際、体育の授業以来まともに運動していないという人もいます。"}},
+    {"@type":"Question","name":"女子でも入れますか？","acceptedAnswer":{"@type":"Answer","text":"もちろんです。キンボールは力よりタイミングと連携の競技なので、性別で差が出にくいのが特徴です。混ざったチームで普通にプレーしています。"}},
+    {"@type":"Question","name":"兼サーやアルバイトと両立できますか？","acceptedAnswer":{"@type":"Answer","text":"できます。練習は月1回以上のペースで、参加は自由です。「今月は忙しいから来月から」も全然アリです。"}},
+    {"@type":"Question","name":"新歓の時期を過ぎてしまいました。まだ入れますか？","acceptedAnswer":{"@type":"Answer","text":"入れます。時期は問いません。学年も問いません。気になったタイミングで連絡してください。"}},
+    {"@type":"Question","name":"まず見学だけしたいです。","acceptedAnswer":{"@type":"Answer","text":"大歓迎です。無理な勧誘はしません。動きやすい服装と、体育館シューズだけ持ってきてください。"}},
+    {"@type":"Question","name":"他大学の学生でも参加できますか？","acceptedAnswer":{"@type":"Answer","text":"一度ご相談ください。インカレとして受け入れられるかは、活動場所の都合にもよります。"}}
+  ]
+}
+</script>
 </head>
 
 <body>
@@ -66,6 +86,7 @@
 
     <nav class="site-nav" id="siteNav" aria-label="メインメニュー">
       <a href="#about">キンボールって？</a>
+      <a href="kinball/">ルール・歴史</a>
       <a href="#points">サークルの特徴</a>
       <a href="#activity">活動について</a>
       <a href="#faq">よくある質問</a>
@@ -80,16 +101,16 @@
   <section class="hero" id="top">
     <div class="hero-ball" aria-hidden="true"></div>
     <div class="wrap hero-inner">
-      <p class="eyebrow">慶應義塾大学 オムニキンサークル</p>
+      <p class="eyebrow">慶應義塾大学 キンボール／マイナースポーツサークル</p>
       <h1 class="hero-title">落ち着きと、<br>少しのワクワク。</h1>
       <div class="rule"></div>
       <p class="hero-lead">
-        「キンボール」という、ちょっと変わった競技をやっています。<br>
-        全員が初心者スタート。運動が得意じゃなくても、大丈夫。
+        慶應でマイナースポーツを探しているなら、「キンボール」はどうですか。<br>
+        メンバーは全員、大学から始めた初心者です。運動が得意じゃなくても大丈夫。
       </p>
       <div class="cta-row">
         <a class="btn btn-primary" href="#join">見学・体験してみる</a>
-        <a class="btn btn-ghost" href="#about">キンボールって何？</a>
+        <a class="btn btn-ghost" href="kinball/">キンボールのルールを見る</a>
       </div>
     </div>
   </section>
@@ -123,6 +144,7 @@
 
       <p class="note">
         サークル名の「オムニキン」は、この掛け声から。ラテン語の <em>omni</em>（すべて）と <em>kin</em>（動き）で、「すべての人が動ける競技を」という意味が込められています。
+        ルールをもっと詳しく知りたい人は <a href="kinball/">キンボールとは（ルール・歴史）</a> をどうぞ。
       </p>
     </div>
   </section>
@@ -195,12 +217,42 @@
     </div>
   </section>
 
+  <!-- ============================================ FOR YOU -->
+  <section class="section" id="foryou">
+    <div class="wrap wrap-narrow">
+      <h2 class="h2">こんな人に向いています</h2>
+      <p class="section-lead">
+        新歓でいろいろ回ってみたけれど決めきれない、という人にこそ見てほしいサークルです。
+      </p>
+      <ul class="bullets bullets-lg">
+        <li>慶應で<strong>マイナースポーツのサークル</strong>を探している</li>
+        <li>大学から<strong>新しいスポーツ</strong>を始めてみたい</li>
+        <li>運動はしたいけれど、体育会や強豪サークルはきつそうだと感じる</li>
+        <li>兼サーやバイトがあるので、<strong>負担の軽い運動サークル</strong>がいい</li>
+        <li>人数が多すぎて顔と名前が一致しない、みたいなサークルは避けたい</li>
+        <li>新歓の時期をとっくに過ぎたけれど、まだどこかに入りたい</li>
+      </ul>
+    </div>
+  </section>
+
   <!-- ============================================ FAQ -->
   <section class="section section-tint" id="faq">
     <div class="wrap wrap-narrow">
       <h2 class="h2">よくある質問</h2>
 
       <div class="faq">
+        <details>
+          <summary>キンボールって、どんな競技ですか？</summary>
+          <p>直径1.22m・重さ約1kgの大きなボールを使い、1チーム4人・3チームが同時にコートへ入って戦う競技です。1986年にカナダで生まれました。詳しくは <a href="kinball/">キンボールとは（ルール・歴史）</a> にまとめています。</p>
+        </details>
+        <details>
+          <summary>慶應でマイナースポーツのサークルを探しています。</summary>
+          <p>まさにそれです。キンボールは日本ではまだ競技人口が少なく、慶應でやっているのはこのサークルだけです。だからこそ全員が同じスタートラインから始められます。</p>
+        </details>
+        <details>
+          <summary>新歓はいつやっていますか？</summary>
+          <p>春の新歓期を中心に体験会を開いていますが、見学・体験の受け付けは<strong>一年中</strong>やっています。直近の日程は <a href="https://www.instagram.com/omnikin_circle/" target="_blank" rel="noopener">Instagram</a> かDMでご確認ください。</p>
+        </details>
         <details>
           <summary>本当に初心者でも大丈夫ですか？</summary>
           <p>大丈夫です。むしろ経験者がいません。キンボールは高校の部活にほぼ無い競技なので、今いるメンバーも全員が大学から始めています。</p>
@@ -261,8 +313,10 @@
     </div>
     <nav class="footer-nav" aria-label="フッターメニュー">
       <a href="#about">キンボールって？</a>
+      <a href="kinball/">キンボールのルール・歴史</a>
       <a href="#points">サークルの特徴</a>
       <a href="#activity">活動について</a>
+      <a href="#foryou">こんな人に向いています</a>
       <a href="#faq">よくある質問</a>
       <a href="https://www.instagram.com/omnikin_circle/" target="_blank" rel="noopener">Instagram</a>
     </nav>
