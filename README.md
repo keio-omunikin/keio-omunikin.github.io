@@ -19,18 +19,26 @@
 | `robots.txt` / `sitemap.xml` | 検索エンジン向け |
 | `.nojekyll` | GitHub Pages の Jekyll 処理を止める |
 
-## 公開する（GitHub Pages・無料）
+## 公開先
 
-1. GitHub にログインして、新しいリポジトリを作る
-   - 名前は `keio-omnikin.github.io` のように `<アカウント名>.github.io` にすると
-     URL が `https://keio-omnikin.github.io/` になって短い
-   - **Public** にする（Private だと無料プランで Pages が使えない）
-2. このフォルダの中身を全部アップロードする（`.nojekyll` も忘れずに）
-3. リポジトリの **Settings → Pages** を開く
-   - Source: `Deploy from a branch`
-   - Branch: `main` / フォルダは `/ (root)`
-   - Save
-4. 1〜2分待つと公開される
+**https://keio-omunikin.github.io/**
+
+- リポジトリ: `keio-omunikin/keio-omunikin.github.io`（Public）
+- GitHub Pages は `main` ブランチのルートから配信。`<アカウント名>.github.io`
+  という名前のリポジトリなので、Pages は自動で有効になっている
+- 認証はこのMacのSSH鍵 `~/.ssh/id_ed25519_omusa`。
+  不要になったら GitHub の Settings → SSH and GPG keys から
+  「omusa-website (Mac)」を削除する
+
+## 更新する
+
+`index.html` などを直したら、これだけ。1〜2分で反映される。
+
+```bash
+cd ~/dev-projects/omusa-website && git add -A && git commit -m "更新内容" && git push
+```
+
+ファイルを増やした場合も `git add -A` が拾う。
 
 ## URL と Instagram を差し替える
 
