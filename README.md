@@ -14,8 +14,8 @@
 | `styles.css` | 見た目。色は先頭の `:root` にまとまっている |
 | `script.js` | スマホメニュー、スクロールで出てくるアニメ |
 | `configure.py` | サイトURLとInstagramリンクを一括で差し替える |
-| `assets/make_images.py` | ファビコンとOGP画像を作り直す |
-| `assets/ogp.png` | SNSでシェアされたときのカード画像（1200x630） |
+| `make_images.py` | ファビコンとOGP画像を作り直す |
+| `ogp.png` | SNSでシェアされたときのカード画像（1200x630） |
 | `robots.txt` / `sitemap.xml` | 検索エンジン向け |
 | `.nojekyll` | GitHub Pages の Jekyll 処理を止める |
 
@@ -63,5 +63,5 @@ cd ~/dev-projects/omusa-website && python3 -m http.server 8765
 
 ## 写真を足す
 
-`assets/` に画像を置いて、`index.html` の該当箇所に `<img>` を足す。
+リポジトリ直下に画像を置いて、`index.html` の該当箇所に `<img>` を足す。
 練習風景の写真が1枚あるだけで説得力がかなり変わるので、撮れたら入れる。
