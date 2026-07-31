@@ -18,7 +18,10 @@ INSTAGRAM = "https://www.instagram.com/omnikin_circle/"
 
 HERE = Path(__file__).resolve().parent
 
-SITE_PAT = re.compile(r"https://(?:SITE_URL|[A-Za-z0-9.\-]*github\.io(?:/[A-Za-z0-9._\-]+)?)")
+# オリジン部分だけを置換する。パス（/ogp.png など）を飲み込まないよう、
+# ここに「/なんとか」を含めてはいけない。含めると og:image や robots.txt の
+# Sitemap 行がトップページのURLに潰れる。
+SITE_PAT = re.compile(r"https://(?:SITE_URL|[A-Za-z0-9.\-]*github\.io)")
 INSTA_PAT = re.compile(r"INSTAGRAM_URL|https://www\.instagram\.com/[A-Za-z0-9._]+/?")
 
 
