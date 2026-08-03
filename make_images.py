@@ -88,7 +88,7 @@ def build_ogp():
     # 理念をそのままカードの主役にする
     d.text((x, 168), "でっかいボール、", font=f_title, fill=TEXT)
     d.text((x, 242), "でっかい笑顔。", font=f_title, fill=TEXT)
-    d.text((x, 316), "ここでつながる、僕らの輪。", font=f_title, fill=ACCENT)
+    d.text((x, 316), "ここで繋がる、僕らの輪。", font=f_title, fill=ACCENT)
 
     # タイトル下のグラデ下線（スライドの Bullets レイアウトと同じ意匠）
     uy, uw, uh = 418, 300, 7
