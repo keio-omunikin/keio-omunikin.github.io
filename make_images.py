@@ -81,19 +81,21 @@ def build_ogp():
     img.paste(icon, (W - iw - 80, (H - ih) // 2), icon)
 
     x = 88
-    f_title = ImageFont.truetype(FONT, 66)
-    f_lead = ImageFont.truetype(FONT, 34)
-    f_sub = ImageFont.truetype(FONT_LIGHT, 27)
+    f_title = ImageFont.truetype(FONT, 58)
+    f_lead = ImageFont.truetype(FONT, 30)
+    f_sub = ImageFont.truetype(FONT_LIGHT, 25)
 
-    d.text((x, 196), "慶應オムニキン", font=f_title, fill=TEXT)
-    d.text((x, 278), "サークル", font=f_title, fill=TEXT)
+    # 理念をそのままカードの主役にする
+    d.text((x, 168), "でっかいボール、", font=f_title, fill=TEXT)
+    d.text((x, 242), "でっかい笑顔。", font=f_title, fill=TEXT)
+    d.text((x, 316), "ここで繋がる僕らの輪。", font=f_title, fill=ACCENT)
 
     # タイトル下のグラデ下線（スライドの Bullets レイアウトと同じ意匠）
-    uy, uw, uh = 380, 300, 7
+    uy, uw, uh = 418, 300, 7
     img.paste(hgradient(uw, uh), (x, uy))
 
-    d.text((x, uy + 34), "初心者100%スタート。", font=f_lead, fill=ACCENT)
-    d.text((x, uy + 86), "キンボールという競技を、いちから。", font=f_sub, fill=SUB)
+    d.text((x, uy + 32), "慶應オムニキンサークル", font=f_lead, fill=TEXT)
+    d.text((x, uy + 80), "キンボールをやっています。全員、初心者から。", font=f_sub, fill=SUB)
 
     img.save(HERE / "ogp.png")
     print("[ok] ogp.png")
