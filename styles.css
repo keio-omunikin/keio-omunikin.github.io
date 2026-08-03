@@ -422,3 +422,36 @@ figcaption {
   box-shadow: var(--shadow);
   aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 40%;
 }
+
+/* ============================================================ 理念
+   キャッチフレーズ（トップのH1）とは役割が違うので、
+   1画面まるごと使って、言葉だけを置く。装飾は足さないこと。 */
+.creed {
+  /* 白でもtintでもない、ブランド2色をごく薄く流した面 */
+  background: linear-gradient(158deg, #fdf5f4 0%, #ffffff 48%, #f2f8f9 100%);
+  border-block: 1px solid var(--line);
+  min-height: min(86vh, 720px);
+  display: grid; place-items: center;
+  padding-block: clamp(4rem, 12vw, 7rem);
+}
+.creed-inner { text-align: center; }
+
+.creed-label {
+  margin: 0 0 clamp(2.2rem, 6vw, 3.4rem);
+  font-size: .8rem; font-weight: 700; letter-spacing: .22em;
+  color: var(--sub); text-align: center;
+}
+.creed-label::after {
+  content: ""; display: block;
+  width: 52px; height: 4px; border-radius: 2px; background: var(--grad);
+  margin: 1.1rem auto 0;
+}
+
+.creed-text {
+  margin: 0;
+  font-size: clamp(1.15rem, 4.8vw, 2.5rem);
+  font-weight: 900; line-height: 2.05; letter-spacing: .03em;
+  text-align: center;
+  /* 手で入れた改行をそのまま活かすので、両端揃えは切る */
+  text-wrap: balance;
+}

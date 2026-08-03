@@ -37,7 +37,8 @@
 
   // --- スクロールで要素をふわっと出す ---
   const targets = document.querySelectorAll(
-    ".hero-inner > *, .h2, .section-lead, .card, .point, .fact, .faq details, .note, .join-inner > *"
+    ".hero-inner > *, .h2, .section-lead, .card, .point, .fact, .faq details, .note," +
+    " .creed-inner > *, .join-inner > *"
   );
 
   if (!matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
