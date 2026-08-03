@@ -386,3 +386,39 @@ em { font-style: normal; font-weight: 700; }
   font-size: clamp(1.02rem, 3.6vw, 1.2rem); font-weight: 900; line-height: 1.75;
   color: var(--text) !important; text-align: left;
 }
+
+/* ------------------------------------------------------------- 写真 */
+figure { margin: 0; }
+
+figcaption {
+  margin-top: .85rem; color: var(--sub);
+  font-size: .84rem; line-height: 1.75; text-align: left;
+}
+
+/* 理念のすぐ下に置く、いちばん大きい1枚 */
+.hero-photo { margin: 0 0 clamp(1rem, 4vw, 2rem); }
+.hero-photo img {
+  width: 100%; border-radius: var(--radius);
+  box-shadow: 0 10px 40px rgba(46, 42, 40, .13);
+}
+.hero-photo figcaption { text-align: center; }
+
+/* 縦写真を2枚ならべる */
+.photo-pair {
+  display: grid; gap: 1.6rem; margin-top: clamp(2.6rem, 7vw, 4rem);
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+.photo-pair img {
+  width: 100%; border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  /* 縦長すぎるので上寄りで切り抜く */
+  aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 42%;
+}
+
+/* 本文の途中に差し込む1枚 */
+.photo-inline { margin: 2.2rem 0 0; }
+.photo-inline img {
+  width: 100%; max-width: 460px; border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 40%;
+}
